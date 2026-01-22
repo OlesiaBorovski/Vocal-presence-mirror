@@ -1,0 +1,8 @@
+streamlit
+numpy
+librosa
+soundfile
+scipy
+matplotlib
+pydub
+streamlit-audiorecorder
